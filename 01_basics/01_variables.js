@@ -4,5 +4,6 @@ var accountPassword = "12345"; // This is the old way of declaring variables, an
 accountCity = "Jaipur"; // This will create a global variable if not declared with var, let, or const
 // let accountCity = "Jaipur"; // This is the correct way to declare a variable, as this declares the variable in the current/local scope and avoids polluting the global scope.
 
-accountId = 2; // This will throw an error because accountId is declared as a constant and cannot be reassigned.
+/*accountId = 2; // This will throw an error because accountId is declared as a constant and cannot be reassigned. */
 console.log(accountId); // This will log the value of accountId to the console, which is 144553.
+
